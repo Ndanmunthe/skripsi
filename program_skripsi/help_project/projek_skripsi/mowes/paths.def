@@ -1,0 +1,7 @@
+apache2\conf\httpd.conf;slash;35
+mysql\my.ini;slash;35
+php4\php.ini;backslash;59
+php5\php.ini;backslash;59
+www\joomla\configuration.php;slash;0
+www\oscommerce\catalog\includes\configure.php;slash;0
+www\oscommerce\catalog\admin\includes\configure.php;slash;0

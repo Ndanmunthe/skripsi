@@ -1,0 +1,467 @@
+121126 13:23:37 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121126 13:23:37 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121126 13:23:37 [Note] Event Scheduler: Loaded 0 events
+121126 13:23:37 [Note] I:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121127 16:18:58 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121127 16:18:58 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121127 16:18:58 [Note] Event Scheduler: Loaded 0 events
+121127 16:18:58 [Note] I:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121127 16:21:11 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+121128 16:09:17 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121128 16:09:17 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121128 16:09:17 [Note] Event Scheduler: Loaded 0 events
+121128 16:09:17 [Note] I:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121128 16:09:35 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+121128 17:06:36 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121128 17:06:36 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121128 17:06:36 [Note] Event Scheduler: Loaded 0 events
+121128 17:06:36 [Note] I:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121128 17:22:44 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+121130  8:41:57 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121130  8:41:58 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121130  8:41:58 [Note] Event Scheduler: Loaded 0 events
+121130  8:41:58 [Note] I:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121207 14:27:36 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121207 14:27:36 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121207 14:27:36 [Note] Event Scheduler: Loaded 0 events
+121207 14:27:36 [Note] F:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121208 12:26:27 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121208 12:26:27 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121208 12:26:27 [Note] Event Scheduler: Loaded 0 events
+121208 12:26:27 [Note] F:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121212  8:55:47 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121212  8:55:47 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121212  8:55:47 [Note] Event Scheduler: Loaded 0 events
+121212  8:55:47 [Note] H:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121214  8:44:29 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121214  8:44:30 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121214  8:44:30 [Note] Event Scheduler: Loaded 0 events
+121214  8:44:30 [Note] H:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121214  9:03:26 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+121217 13:39:38 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121217 13:39:39 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121217 13:39:39 [Note] Event Scheduler: Loaded 0 events
+121217 13:39:39 [Note] H:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121217 13:41:15 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+121218  8:39:04 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+121218  8:39:04 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+121218  8:39:04 [Note] Event Scheduler: Loaded 0 events
+121218  8:39:04 [Note] H:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+121218  8:40:33 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+130109 11:56:42 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+130109 11:56:42 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+130109 11:56:42 [Note] Event Scheduler: Loaded 0 events
+130109 11:56:42 [Note] F:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+130109 12:00:02 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+130109 23:22:19 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+130109 23:22:19 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+130109 23:22:19 [Note] Event Scheduler: Loaded 0 events
+130109 23:22:19 [Note] F:\mowes_portable\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+241017  7:03:34 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+241017  7:03:34 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+241017  7:03:34 [Note] Event Scheduler: Loaded 0 events
+241017  7:03:34 [Note] D:\Kuliah\data PKL\project_PKL\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+241017  7:10:10 [Note] D:\Kuliah\data PKL\project_PKL\mysql\bin\mysqld-nt.exe: Normal shutdown
+
+241017  7:10:10 [Note] Event Scheduler: Purging the queue. 0 events
+241021 10:12:07 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+241021 10:12:07 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+241021 10:12:07 [Note] Event Scheduler: Loaded 0 events
+241021 10:12:07 [Note] D:\Kuliah\data PKL\project_PKL\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+241021 10:12:43 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+241021 10:27:57 [Note] D:\Kuliah\data PKL\project_PKL\mysql\bin\mysqld-nt.exe: Normal shutdown
+
+241021 10:27:57 [Note] Event Scheduler: Purging the queue. 0 events
+241217 21:31:32 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+241217 21:31:32 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+241217 21:31:32 [Note] Event Scheduler: Loaded 0 events
+241217 21:31:32 [Note] D:\Studying\data PKL\project_PKL\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+241217 21:38:07 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+241217 21:45:05 [Note] D:\Studying\data PKL\project_PKL\mysql\bin\mysqld-nt.exe: Normal shutdown
+
+241217 21:45:05 [Note] Event Scheduler: Purging the queue. 0 events
+250223  3:32:02 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+250223  3:32:02 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+250223  3:32:02 [Note] Event Scheduler: Loaded 0 events
+250223  3:32:02 [Note] D:\Studying\data PKL\project_PKL\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+250223  3:49:00 [Note] D:\Studying\data PKL\project_PKL\mysql\bin\mysqld-nt.exe: Normal shutdown
+
+250223  3:49:00 [Note] Event Scheduler: Purging the queue. 0 events
+250301  9:12:01 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+250301  9:12:01 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+250301  9:12:01 [Note] Event Scheduler: Loaded 0 events
+250301  9:12:01 [Note] D:\Studying\skripsi\program\projek_skripsi\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+250305 21:47:13 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+250305 21:47:13 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+250305 21:47:13 [Note] Event Scheduler: Loaded 0 events
+250305 21:47:13 [Note] D:\Studying\skripsi\program\projek_skripsi\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+250305 21:49:34 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+250307 15:19:31 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+250307 15:19:31 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+250307 15:19:31 [Note] Event Scheduler: Loaded 0 events
+250307 15:19:31 [Note] D:\Studying\skripsi\program\projek_skripsi\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+250316 11:25:35 [ERROR] Missing system table mysql.proxies_priv; please run mysql_upgrade to create it
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'events_waits_current' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'events_waits_history' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'events_waits_history_long' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'setup_consumers' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'setup_instruments' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'setup_timers' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'performance_timers' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'threads' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_thread_by_event_name' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'events_waits_summary_by_instance' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'events_waits_summary_global_by_event_name' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'file_summary_by_event_name' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'file_summary_by_instance' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'mutex_instances' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'rwlock_instances' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'cond_instances' has the wrong structure
+250316 11:25:35 [ERROR] Native table 'performance_schema'.'file_instances' has the wrong structure
+250316 11:25:35 [Note] Event Scheduler: Loaded 0 events
+250316 11:25:35 [Note] D:\Studying\skripsi\program\projek_skripsi\mysql\bin\mysqld-nt.exe: ready for connections.
+Version: '5.5.8'  socket: ''  port: 3306  MySQL Community Server (GPL)
+250316 11:28:58 [ERROR] Incorrect definition of table mysql.proc: expected column 'comment' at position 15 to have type text, found type char(64).
+250316 11:42:11 [Note] D:\Studying\skripsi\program\projek_skripsi\mysql\bin\mysqld-nt.exe: Normal shutdown
+
+250316 11:42:11 [Note] Event Scheduler: Purging the queue. 0 events

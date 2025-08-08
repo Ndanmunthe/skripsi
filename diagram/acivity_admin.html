@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Activity Diagram Admin</title>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true });
+  </script>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; background: #f9f9f9; }
+    .mermaid { background: #fff; padding: 1rem; border-radius: 10px; box-shadow: 0 0 10px #ccc; }
+  </style>
+</head>
+<body>
+
+<h2>Activity Diagram - Admin</h2>
+
+<div class="mermaid">
+flowchart TD
+    Start([Start]) --> Login["Login ke sistem"]
+    Login --> Autentikasi{"Autentikasi valid?"}
+    Autentikasi -- "Ya" --> Dashboard["Masuk ke dashboard"]
+    Autentikasi -- "Tidak" --> Login
+
+    Dashboard --> Karyawan["Kelola Data Karyawan"]
+    Dashboard --> Pelanggan["Kelola Data Pelanggan"]
+    Dashboard --> Kategori["Kelola Kategori Produk"]
+    Dashboard --> Produk["Kelola Produk"]
+    Dashboard --> Order["Kelola Order"]
+    Dashboard --> Transaksi["Kelola Transaksi"]
+    Dashboard --> Promo["Kelola Promo"]
+    Dashboard --> Laporan["Lihat/Cetak Laporan"]
+    Dashboard --> Kriteria["Lihat Data Kriteria"]
+    Dashboard --> Alternatif["Lihat Alternatif"]
+    Dashboard --> Penilaian["Lihat Proses SAW"]
+    Dashboard --> Ranking["Lihat Hasil Perankingan"]
+
+    Dashboard --> Logout["Logout"]
+    Logout --> End([End])
+</div>
+
+</body>
+</html>

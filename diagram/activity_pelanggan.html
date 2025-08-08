@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Activity Diagram - Pelanggan</title>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true });
+  </script>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; background: #f9f9f9; }
+    .mermaid { background: #fff; padding: 1rem; border-radius: 10px; box-shadow: 0 0 10px #ccc; }
+  </style>
+</head>
+<body>
+
+<h2>Activity Diagram - Pelanggan</h2>
+
+<div class="mermaid">
+flowchart TD
+    Start([Start]) --> Login["Login ke sistem"]
+    Login --> Autentikasi{"Autentikasi valid?"}
+    Autentikasi -- "Ya" --> Dashboard["Masuk ke dashboard pelanggan"]
+    Autentikasi -- "Tidak" --> Login
+
+    Dashboard --> Profil["Lihat & Kelola Profil"]
+    Dashboard --> Produk["Lihat Produk"]
+    Dashboard --> Checkout["Konfirmasi Transaksi (Checkout)"]
+    Dashboard --> Pengiriman["Cek Status Pengiriman"]
+    Dashboard --> Kontak["Lihat Info Kontak Toko"]
+    Dashboard --> Pesan["Kirim Pesan ke Toko"]
+
+    Dashboard --> Logout["Logout"]
+    Logout --> End([End])
+</div>
+
+</body>
+</html>

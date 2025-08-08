@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Class Diagram Mahkota Sport</title>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+    mermaid.initialize({ startOnLoad: true });
+  </script>
+  <style>
+    body { font-family: sans-serif; padding: 2rem; background: #f9f9f9; }
+    .mermaid { background: #fff; padding: 1rem; border-radius: 10px; box-shadow: 0 0 10px #ccc; }
+  </style>
+</head>
+<body>
+
+<h2>Class Diagram Mahkota Sport</h2>
+
+<div class="mermaid">
+classDiagram
+
+  class Member {
+    +id_member: varchar
+    +no_telp: varchar
+    +alamat: text
+    +kota: varchar
+    +pos: varchar
+    +member: varchar
+    +email: varchar
+    +foto_member: text
+    +tgl_daftar: datetime
+  }
+
+  class Alternatif_SAW {
+    +id_alternatif: int
+    +id_member: varchar
+    +nama_alternatif: varchar
+  }
+
+  class Penilaian_SAW {
+    +id_penilaian: int
+    +id_alternatif: int
+    +id_kriteria: int
+    +nilai: float
+  }
+
+  class Kriteria_SAW {
+    +id_kriteria: int
+    +nama_kriteria: varchar
+    +bobot: decimal
+    +tipe: enum
+  }
+
+  class Orders {
+    +id_order: varchar
+    +id_member: varchar
+    +id_transfer: varchar
+    +id_promo: varchar
+    +tipe_pembayaran: varchar
+    +tgl_order: datetime
+    +tgl_bayar: datetime
+    +status: tinyint
+    +validasi: varchar
+    +diskon: double
+    +total: double
+    +view: varchar
+  }
+
+  class Orders_Items {
+    +id: int
+    +id_order: varchar
+    +id_produk: varchar
+    +jumlah_order: int
+  }
+
+  class Bukti_Transfer {
+    +id_transfer: varchar
+    +id_order: varchar
+    +nama_bank: varchar
+    +jumlah: double
+    +file: text
+    +tgl: datetime
+  }
+
+  class Promo {
+    +id_promo: varchar
+    +judul_promo: varchar
+    +deskripsi: text
+    +kode_promo: varchar
+    +besar_promo: double
+    +min_order: double
+    +mulai_promo: date
+    +akhir_promo: date
+  }
+
+  class Produk {
+    +id_produk: varchar
+    +nama_produk: varchar
+    +deskripsi: text
+    +brand: varchar
+    +stok: int
+    +harga: double
+    +id_kategori: varchar
+    +foto_produk: text
+  }
+
+  class Gudang {
+    +id_datagudang: varchar
+    +id_produk: varchar
+    +stok: int
+    +status: int
+  }
+
+  class Login {
+    +id_user: varchar
+    +username: varchar
+    +password: varchar
+    +level: int
+    +blokir: int
+  }
+
+  class Messages {
+    +id_message: int
+    +sender_id: varchar
+    +receiver_id: varchar
+    +message_text: text
+    +sent_at: datetime
+    +is_read: tinyint
+  }
+
+  class Karyawan {
+    +id_karyawan: varchar
+    +nama: varchar
+    +jk: varchar
+    +tmp_lahir: varchar
+    +tgl_lahir: date
+    +alamat: text
+    +no_telp: varchar
+    +email: varchar
+    +foto: text
+    +tgl_daftar: datetime
+  }
+
+  class Alat {
+    +id_alat: varchar
+    +id_kategori: varchar
+    +nama_alat: varchar
+  }
+
+  class Kategori_Olahraga {
+    +id_kategori_olahraga: varchar
+    +kategori_olahraga: varchar
+  }
+
+  class Kategori_Musik {
+    +id_kategori_musik: varchar
+    +kategori_musik: varchar
+  }
+
+  %% Relasi
+  Member --> Alternatif_SAW
+  Member --> Orders
+  Alternatif_SAW --> Penilaian_SAW
+  Kriteria_SAW --> Penilaian_SAW
+  Orders --> Orders_Items
+  Orders --> Bukti_Transfer
+  Orders --> Promo
+  Produk --> Orders_Items
+  Produk --> Gudang
+  Login --> Messages : sender/receiver
+  Messages --> Messages : komunikasi
+
+</div>
+
+</body>
+</html>
